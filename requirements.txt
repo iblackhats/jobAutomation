@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+selenium
+pandas
+python-dotenv
+streamlit
+lxml
+fake-useragent
+schedule
+openpyxl
+plotly
+pypdf
+docx2txt

@@ -1,0 +1,107 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+job_search.db
+
+# Logs
+*.log
+job_search.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ChromeDriver
+chromedriver.exe
+chromedriver
+
+# Exports and Reports
+*.xlsx
+*.csv
+job_search_report_*
+export_*
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Node modules (if using any)
+node_modules/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# pytest
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Backup files
+*.bak
+*.backup
+backup_*
+
+# Test files
+test_*.db
+test_*.log
+
+# Email attachments (if any)
+attachments/
+*.pdf
+*.doc
+*.docx
+
+# Configuration files with sensitive data
+config.ini
+secrets.json
